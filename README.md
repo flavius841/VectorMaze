@@ -14,6 +14,12 @@
 
 ---
 
+**Play the game here:**  
+https://flavius123.itch.io/vector-maze
+
+
+---
+
 **Level Generation Logic**
 
 First, the level generates a matrix that will be the base for spawning the visuals. It uses a "Reverse-Fill" algorithm, because instead of building the maze randomly and then at the end checking if it is solvable, my code will check after every vector that is spawned if it has a clear path.
@@ -58,14 +64,6 @@ This is how it looks a 2D and a 3D vector maze:
 ![image alt](https://github.com/flavius841/VectorMaze/blob/268e1852d86374c91fe88167fd1ac6445c0177f1/Maze2D.png)
 
 ![image alt](https://github.com/flavius841/VectorMaze/blob/268e1852d86374c91fe88167fd1ac6445c0177f1/Maze3D.png)
-
----
-
-**Play the game here:**  
-https://flavius123.itch.io/vector-maze
-
-
----
 
 
 **Run or continue development locally:**
